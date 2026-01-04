@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Locations | Etah Morning Club</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Dancing+Script:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-content">
+        <span class="org-name">ETAH MORNING CLUB</span>
+        <div class="top-bar-right">
+          <a href="#donate" class="btn btn-primary">Donate Now</a>
+          <a href="#login" class="top-link">Log In</a>
+          <a href="#contact" class="top-link">Careers</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Location Search Section -->
+    <section class="location-search">
+      <div class="container">
+        <div class="search-box">
+          <div class="search-field">
+            <label>ENTER LOCATION OR ADDRESS</label>
+            <div class="input-wrapper">
+              <input
+                type="text"
+                placeholder="Search by location"
+                id="location-input"
+              />
+              <button class="search-icon-btn">
+                <i class="fas fa-search"></i>
+              </button>
+            </div>
+          </div>
+          <div class="distance-field">
+            <label>DISTANCE</label>
+            <select id="distance-select">
+              <option value="any">Any distance</option>
+              <option value="5">Within 5 km</option>
+              <option value="10">Within 10 km</option>
+              <option value="25">Within 25 km</option>
+              <option value="50">Within 50 km</option>
+            </select>
+          </div>
+        </div>
+        <div class="filter-section">
+          <button class="filter-btn" id="filter-toggle">
+            Filter by activities <i class="fas fa-plus"></i>
+          </button>
+          <div class="filter-options" id="filter-options">
+            <label class="filter-checkbox">
+              <input type="checkbox" value="yoga" /> Yoga & Meditation
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox" value="exercise" /> Morning Exercise
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox" value="walking" /> Walking Club
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox" value="health" /> Health Programs
+            </label>
+            <label class="filter-checkbox">
+              <input type="checkbox" value="community" /> Community Events
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locations List -->
+    <section class="locations-list">
+      <div class="container">
+        <div class="locations-grid">
+          <!-- Location Card 1 -->
+          <div class="location-card">
+            <div class="location-image">
+              <img
+                src="https://res.cloudinary.com/dca4lfbko/image/upload/v1767450919/cycle_grspwe.jpg"
+                alt="Main Ground"
+              />
+            </div>
+            <div class="location-info">
+              <h3>Main Ground - City Center</h3>
+              <p class="location-address">
+                <i class="fas fa-map-marker-alt"></i>
+                Near Clock Tower, Etah, Uttar Pradesh
+              </p>
+              <p class="location-timing">
+                <i class="fas fa-clock"></i>
+                5:30 AM - 7:30 AM (Daily)
+              </p>
+              <div class="location-activities">
+                <span class="activity-tag">Yoga</span>
+                <span class="activity-tag">Exercise</span>
+                <span class="activity-tag">Walking</span>
+              </div>
+              <a href="#" class="btn btn-dark btn-sm">View Details</a>
+            </div>
+          </div>
+
+          <!-- Location Card 2 -->
+          <div class="location-card">
+            <div class="location-image">
+              <img
+                src="https://res.cloudinary.com/dca4lfbko/image/upload/v1767450919/pp_c9obq7.jpg"
+                alt="Park Location"
+              />
+            </div>
+            <div class="location-info">
+              <h3>Gandhi Park</h3>
+              <p class="location-address">
+                <i class="fas fa-map-marker-alt"></i>
+                Gandhi Nagar, Etah
+              </p>
+              <p class="location-timing">
+                <i class="fas fa-clock"></i>
+                6:00 AM - 8:00 AM (Daily)
+              </p>
+              <div class="location-activities">
+                <span class="activity-tag">Walking</span>
+                <span class="activity-tag">Meditation</span>
+              </div>
+              <a href="#" class="btn btn-dark btn-sm">View Details</a>
+            </div>
+          </div>
+
+          <!-- Location Card 3 -->
+          <div class="location-card">
+            <div class="location-image">
+              <img
+                src="https://res.cloudinary.com/dca4lfbko/image/upload/v1767450919/clip_ifix1e.jpg"
+                alt="Community Hall"
+              />
+            </div>
+            <div class="location-info">
+              <h3>Community Hall</h3>
+              <p class="location-address">
+                <i class="fas fa-map-marker-alt"></i>
+                Civil Lines, Etah
+              </p>
+              <p class="location-timing">
+                <i class="fas fa-clock"></i>
+                5:30 AM - 7:00 AM (Mon-Sat)
+              </p>
+              <div class="location-activities">
+                <span class="activity-tag">Indoor Exercise</span>
+                <span class="activity-tag">Health Talks</span>
+              </div>
+              <a href="#" class="btn btn-dark btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Back to Home -->
+    <section class="back-home">
+      <div class="container">
+        <a href="index.html" class="btn btn-primary"
+          ><i class="fas fa-arrow-left"></i> Back to Home</a
+        >
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-logo">
+            <div class="logo">
+              <a href="index.html">
+                <img
+                  src="https://res.cloudinary.com/dca4lfbko/image/upload/v1767449897/WhatsApp_Image_2026-01-03_at_19.41.18_evb9wn.jpg"
+                  alt="Etah Morning Club Logo"
+                  class="logo-img"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="#policies">Policies</a>
+            <a href="#join">Join</a>
+          </div>
+          <div class="footer-social">
+            <h4>Stay Connected</h4>
+            <div class="social-icons">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="copyright">
+            <p>Copyright© Etah Morning Club</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Filter toggle
+      const filterToggle = document.getElementById("filter-toggle");
+      const filterOptions = document.getElementById("filter-options");
+
+      filterToggle.addEventListener("click", () => {
+        filterOptions.classList.toggle("active");
+        const icon = filterToggle.querySelector("i");
+        icon.classList.toggle("fa-plus");
+        icon.classList.toggle("fa-minus");
+      });
+    </script>
+  </body>
+</html>
